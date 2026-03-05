@@ -36,14 +36,8 @@ During the evaluation phase, we used classic image captioning evaluation metrics
 
 Note:For reasoning on a single image, you can use our inference.py file.
 
-4.Object Detection
-
-For the object detection function, we use the [Deformable-DETR](https://github.com/fundamentalvision/Deformable-DETR) framework. If you need to use other frameworks, you only need to migrate the code library of the corresponding framework to our code library.
-
 ## Acknowledgement
 We would like to thank Junlong Jia, Ying Hu, Xi Weng and others for building the [TinyLLaVA](https://github.com/TinyLLaVA/TinyLLaVA_Factory) framework.
-
-We would like to thank Xizhou Zhu, Weijie Su, Lewei Lu and others for their work on [Deformable-DETR](https://github.com/fundamentalvision/Deformable-DETR).
 
 ## Community efforts
 Our code repository is built on top of the [TinyLLaVA](https://github.com/TinyLLaVA/TinyLLaVA_Factory) project. Great work!
